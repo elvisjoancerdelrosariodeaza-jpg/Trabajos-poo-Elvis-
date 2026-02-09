@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Esto es para practicar/1.0.0": {
+        "runtime": {
+          "Esto es para practicar.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Esto es para practicar/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

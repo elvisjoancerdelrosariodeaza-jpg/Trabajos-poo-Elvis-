@@ -1,0 +1,14 @@
+C:\Users\User\OneDrive - Universidad Central del Este\Escritorio\Elvis programador\Esto es para practicar\Esto es para practicar\bin\Debug\net9.0\Esto es para practicar.exe
+C:\Users\User\OneDrive - Universidad Central del Este\Escritorio\Elvis programador\Esto es para practicar\Esto es para practicar\bin\Debug\net9.0\Esto es para practicar.deps.json
+C:\Users\User\OneDrive - Universidad Central del Este\Escritorio\Elvis programador\Esto es para practicar\Esto es para practicar\bin\Debug\net9.0\Esto es para practicar.runtimeconfig.json
+C:\Users\User\OneDrive - Universidad Central del Este\Escritorio\Elvis programador\Esto es para practicar\Esto es para practicar\bin\Debug\net9.0\Esto es para practicar.dll
+C:\Users\User\OneDrive - Universidad Central del Este\Escritorio\Elvis programador\Esto es para practicar\Esto es para practicar\bin\Debug\net9.0\Esto es para practicar.pdb
+C:\Users\User\OneDrive - Universidad Central del Este\Escritorio\Elvis programador\Esto es para practicar\Esto es para practicar\obj\Debug\net9.0\Esto es para practicar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\OneDrive - Universidad Central del Este\Escritorio\Elvis programador\Esto es para practicar\Esto es para practicar\obj\Debug\net9.0\Esto es para practicar.AssemblyInfoInputs.cache
+C:\Users\User\OneDrive - Universidad Central del Este\Escritorio\Elvis programador\Esto es para practicar\Esto es para practicar\obj\Debug\net9.0\Esto es para practicar.AssemblyInfo.cs
+C:\Users\User\OneDrive - Universidad Central del Este\Escritorio\Elvis programador\Esto es para practicar\Esto es para practicar\obj\Debug\net9.0\Esto es para practicar.csproj.CoreCompileInputs.cache
+C:\Users\User\OneDrive - Universidad Central del Este\Escritorio\Elvis programador\Esto es para practicar\Esto es para practicar\obj\Debug\net9.0\Esto es para practicar.dll
+C:\Users\User\OneDrive - Universidad Central del Este\Escritorio\Elvis programador\Esto es para practicar\Esto es para practicar\obj\Debug\net9.0\refint\Esto es para practicar.dll
+C:\Users\User\OneDrive - Universidad Central del Este\Escritorio\Elvis programador\Esto es para practicar\Esto es para practicar\obj\Debug\net9.0\Esto es para practicar.pdb
+C:\Users\User\OneDrive - Universidad Central del Este\Escritorio\Elvis programador\Esto es para practicar\Esto es para practicar\obj\Debug\net9.0\Esto es para practicar.genruntimeconfig.cache
+C:\Users\User\OneDrive - Universidad Central del Este\Escritorio\Elvis programador\Esto es para practicar\Esto es para practicar\obj\Debug\net9.0\ref\Esto es para practicar.dll
